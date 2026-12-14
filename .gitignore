@@ -12,3 +12,13 @@ build
 **/*.app
 **/main
 **/*.pdf
+
+# 力扣截图工具：依赖、浏览器配置（几百 MB）、登录凭证（等于密码，绝不能提交）
+tools/leetcode-capture/node_modules/
+tools/leetcode-capture/data/profile/
+tools/leetcode-capture/data/cookies.json
+
+# 打包产物可随时用 step4_zip.py 重新生成，不入库
+数据结构刷题截图/*.zip
+# 编译出来的可执行文件（与 .cpp 同名、无扩展名）
+app/HOMEWORK/**/work[0-9]

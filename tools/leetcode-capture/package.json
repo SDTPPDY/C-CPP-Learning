@@ -1,0 +1,17 @@
+{
+  "name": "leetcode-capture",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "把力扣已通过题目按数据结构章节截图归档（Playwright 驱动，复用登录态）",
+  "scripts": {
+    "fetch": "node step1_fetch.mjs",
+    "chapters": "node step2_chapters.mjs",
+    "shots": "node step3_shots.mjs",
+    "zip": "python3 step4_zip.py",
+    "all": "npm run fetch && npm run chapters && npm run shots && npm run zip"
+  },
+  "dependencies": {
+    "playwright": "^1.66.0"
+  }
+}
